@@ -1,0 +1,15 @@
+# .env (has no secrets here, but keep it out of git anyway)
+.env
+# Python
+.venv/
+venv/
+__pycache__/
+*.pyc
+# Piper voice model files (large, downloaded separately — see agent/models/README.md)
+agent/models/*.onnx
+agent/models/*.onnx.json
+# LiveKit console-mode recordings
+console-recordings/
+# OS
+.DS_Store
+Thumbs.db

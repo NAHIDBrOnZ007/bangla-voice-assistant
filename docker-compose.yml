@@ -1,0 +1,15 @@
+# LiveKit server only, in --dev mode (no key/secret setup needed).
+# Ollama and the Python agent run on the HOST, not in Docker, for this
+# CPU-only local test — Ollama in Docker on Windows is slower and harder
+# to debug, and the agent needs the host's mic/speakers for console mode.
+#
+# Usage:  docker compose up
+# Then in another terminal:  python agent/agent.py dev
+services:
+  livekit:
+    image: livekit/livekit-server:latest
+    command: --dev
+    ports:
+      - "7880:7880"    # WebSocket API (agent + browser connect here)
+      - "7881:7881"    # HTTP API
+      - "7882:7882/udp" # RTC media (UDP)

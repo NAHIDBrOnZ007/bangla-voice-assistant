@@ -1,0 +1,10 @@
+# Pinned dependencies — verified together against livekit-agents 1.8.13.
+# Install with:  pip install -r agent/requirements.txt
+# Python 3.11 - 3.13, Windows / Linux / macOS. CPU-only (no GPU needed).
+livekit-agents==1.8.13
+livekit-plugins-openai==1.8.13
+livekit-plugins-silero==1.8.13
+faster-whisper==1.2.1
+piper-tts==1.8.0
+python-dotenv==1.2.4
+numpy==2.5.5
